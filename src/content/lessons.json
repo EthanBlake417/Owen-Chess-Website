@@ -4,7 +4,7 @@
   "calUsername": "blundermanchess",
   "payment": {
     "heading": "Payment",
-    "price": "$50 for 1 on 1 lesson| $20 for group lesson ($75 discount/month)",
+    "price": "DM Me",
     "note": "Pay before your session. Venmo preferred — PayPal charges a transaction fee.",
     "venmo": {
       "label": "Pay with Venmo",
@@ -20,20 +20,8 @@
     "heading": "Questions",
     "items": [
       {
-        "question": "What is different between the Group Coaching and the 1 on 1 Coaching?",
-        "answer": "Group Coaching is a structured, step-by-step course designed for players in a similar rating range. It covers core improvement areas like tactics, calculation, and positional understanding in a methodical way, helping you build strong fundamentals and improve steadily over time.\n\n1-on-1 Coaching is fully personalized and focuses on your own games, mistakes, and patterns. It’s designed to target specific issues you can fix quickly, as well as deeper work like opening preparation or any areas of your game you know are weak and want to improve directly."
-      },
-      {
-        "question": "How do I sign up for the Group Coaching discount rate?",
-        "answer": "You can simply pay the discounted monthly rate of $75. The group coaching is normally $20 per week, but the monthly option gives you access for $75 instead of paying weekly. Once you’ve paid, you’ll be included in all group coaching sessions for that month, and you won’t be charged for individual weeks."
-      },
-      {
         "question": "What is your chess rating?",
-        "answer": "I've hit 2113 rapid and 1978 blitz on chess.com.\n\nMy USCF is currently 1560, but I haven't put a ton of time into OTB chess."
-      },
-      {
-        "question": "What rating range do you coach?",
-        "answer": "All levels welcome. Sessions are tailored to where you are and where you want to go."
+        "answer": "I've hit 2228 rapid and 2142 blitz on chess.com.\n\nMy USCF is currently 1560, but I haven't put a ton of time into OTB chess."
       },
       {
         "question": "How long have you been coaching?",
